@@ -1,7 +1,7 @@
-Welcome to the SurvivalAMD wiki!
+Welcome to the Survival-Manual wiki!
 ![Survival Predator](https://github.com/amdsoo/SurvivalAMD/assets/123041239/20353d73-8e68-4371-bfd6-51714f1fc7ca)
 
-# SurvivalAMD
+# Survival-Manual
 This game is to observe how predators adopts strategy to eat prey. 
 There are three objects
   a/ Plants who grow, die and reborn every X iterations , they hold calories 
